@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O Projeto</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Botão do menu -->
+  <button id="menu-btn" class="menu-btn">☰</button>
+  <div class="link-grupo">
+    <a href="colaboradores.html">NextStage</a>
+  </div>
+
+  <!-- Menu lateral -->
+  <nav id="sidebar" class="sidebar">
+    <h2>NextStageBebe</h2>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="proposito.html">Propósito</a></li>
+      <li><a href="o-que-e-um-autorama.html">O que é um autorama?</a></li>
+      <li><a href="quartus.html">Quartus II</a></li>
+      <li><a href="o-projeto.html" class="ativo">O Projeto</a></li>
+      <li><a href="colaboradores.html">Colaboradores</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <header class="hero" style="background-image: url('img/pistaprojet.jpg');">
+    <div class="hero-text">
+      <h1>O Projeto</h1>
+      <h3>Construção e funcionamento</h3>
+      <p>O JK Flip-Flop (JKFF) está ligado ao sensor e faz a sincronização entre o sensor e o cronômetro.</p>
+    </div>
+  </header>
+
+  <!-- Conteúdo principal -->
+  <main class="conteudo">
+    <section class="descricao">
+      <p>
+        No circuito, existem dois sensores:<br><br>
+        - O pino 61 é o que recebe o sinal do laser, ou seja, ele detecta quando o feixe está passando.<br>
+        - O pino 63 serve como fonte de alimentação e também ajuda a indicar para a placa que existe um laser ativo.<br><br>
+        A porta NOT tem a função de inverter o sinal do sensor.<br><br>
+        Quando o laser está atingindo o sensor normalmente, a saída é 0.<br>
+        Quando o laser é interrompido (por exemplo, quando algo passa na frente), o circuito gera um pulso de 1 bit, ou seja, a saída muda para 1 por um instante.<br><br>
+        O T Flip-Flop (TFF) é usado aqui apenas para entender a lógica do funcionamento.<br>
+        A frequência de 100 Hz representa o ritmo de contagem — é como se fosse meio ciclo de clock gerado pelo próprio sensor.<br>
+        Esse sinal de clock chega através da fonte de alimentação, e é ele que mantém o sistema sincronizado e funcionando corretamente.
+      </p>
+    </section>
+        <video width="700" controls>
+            <source src="video/sensor.mp4" type="video/mp4">
+        </video>
+        <p>*Demonstração do sensor funcionando*</p>
+    </section>
+</main>
+  </main>
+   <main class="conteudo">
+    <section class="descricao">
+      <div class="imagens-lado">
+        <img src="img/Esquema.jpeg" alt="esquema do projeto no Quartus">
+        <img src="img/pistaprojet.jpg" alt="o projeto final">
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quartus II</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Botão do menu -->
+  <button id="menu-btn" class="menu-btn">☰</button>
+  <div class="link-grupo">
+    <a href="colaboradores.html">NextStage</a>
+  </div>
+
+  <!-- Menu lateral -->
+  <nav id="sidebar" class="sidebar">
+    <h2>NextStageBebe</h2>
+    <ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="proposito.html">Propósito</a></li>
+      <li><a href="o-que-e-um-autorama.html">O que é um autorama?</a></li>
+      <li><a href="quartus.html" class="ativo">Quartus II</a></li>
+      <li><a href="o-projeto.html">O Projeto</a></li>
+      <li><a href="colaboradores.html">Colaboradores</a></li>
+    </ul>
+  </nav>
+
+  <!-- Banner -->
+  <header class="hero" style="background-image: url('img/quartusII.jpg');">
+    <div class="hero-text">
+      <h1>Quartus II</h1>
+      <h3>Desenvolvimento e simulação dos circuitos</h3>
+      <p>O Quartus II foi utilizado para simular os circuitos lógicos responsáveis pelo controle do autorama, 
+        garantindo precisão e eficiência.</p>
+    </div>
+  </header>
+  <!-- Conteúdo principal -->
+  <main class="conteudo">
+    <section class="descricao">
+      <p>
+        Diagrama de Blocos (Block Diagram/Schematic)<br><br>
+        Como funciona:<br>
+        Em vez de escrever linhas de código em linguagens como VHDL ou Verilog, 
+        você projeta o circuito visualmente, arrastando e conectando blocos que representam componentes lógicos
+         (portas AND, OR, flip-flops, etc.) ou blocos funcionais mais complexos
+          (como somadores, decodificadores, ou até mesmo módulos de memória).<br><br>
+        Hierarquia de Design:<br><br>
+        O software permite a criação de blocos de design reutilizáveis. Você pode criar um circuito complexo usando código
+         VHDL/Verilog e, em seguida, gerar um símbolo (bloco) a partir dele para ser usado em um diagrama de blocos de nível superior,
+        facilitando o gerenciamento de projetos grandes.<br>
+      </p>
+    </section>
+  </main>
+
+  <!-- Conteúdo principal -->
+  <main class="conteudo">
+    <section class="descricao">
+      <div class="imagens-lado">
+        <img src="img/placautp.jpg" alt="Placa UTP">
+        <img src="img/quartusII.jpg" alt="Software Quartus II">
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
